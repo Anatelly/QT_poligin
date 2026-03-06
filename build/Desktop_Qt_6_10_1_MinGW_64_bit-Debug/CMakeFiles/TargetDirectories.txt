@@ -1,0 +1,9 @@
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/my_soft.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/my_soft_autogen_timestamp_deps.dir
+C:/Users/egorov_aa/Documents/QT_TEST/my_soft/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/my_soft_autogen.dir
